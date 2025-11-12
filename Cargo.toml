@@ -21,7 +21,7 @@ default = ["we_precompile"]
 we_precompile = []
 
 [dev-dependencies]
-criterion = { version = "0.5" }
+criterion = { version = "0.7" }
 
 [[bench]]
 name = "or_we_bench"
