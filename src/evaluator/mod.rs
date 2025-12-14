@@ -278,7 +278,6 @@ mod tests {
     };
     use std::collections::HashMap;
 
-
     type CompareExpress<T> = crate::Comparison<T, RustSymbol>;
 
     impl<T> ValueGetter<T> for HashMap<&'static str, T> {
