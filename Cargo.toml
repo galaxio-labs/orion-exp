@@ -12,7 +12,7 @@ readme = "src/README.md"
 [dependencies]
 derive-getters = "~0.5"
 wildmatch = "~2.6"
-ipnet = "~2.11"
+ipnet = "~2.12"
 chrono = { version = "~0.4" }
 
 
