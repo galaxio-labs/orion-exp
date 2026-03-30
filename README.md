@@ -1,6 +1,6 @@
 # orion-exp
-![CI](https://github.com/galaxy-sec/origin-exp/workflows/CI/badge.svg)
-[![codecov](https://codecov.io/gh/galaxy-sec/orion-exp/graph/badge.svg?token=6SVCXBHB6B)](https://codecov.io/gh/galaxy-sec/orion-exp)
+![CI](https://github.com/galaxio-labs/orion-exp/workflows/CI/badge.svg)
+[![codecov](https://codecov.io/gh/galaxio-labs/orion-exp/graph/badge.svg)](https://codecov.io/gh/galaxio-labs/orion-exp)
 ![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)
 
 Rust表达式求值库，支持逻辑运算和比较运算，适用于规则引擎、数据过滤和配置验证等场景。

@@ -7,7 +7,10 @@ license = "MIT OR Apache-2.0"
 # 可选但推荐：在 crates.io 展示用的简介与 README
 # 如需英文描述可自行调整
 description = "一个用于逻辑与比较运算的表达式求值库"
-readme = "src/README.md"
+readme = "README.md"
+repository = "https://github.com/galaxio-labs/orion-exp"
+homepage = "https://github.com/galaxio-labs/orion-exp"
+documentation = "https://docs.rs/orion_exp"
 
 [dependencies]
 derive-getters = "0.5"
