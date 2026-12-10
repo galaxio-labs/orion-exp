@@ -1,7 +1,7 @@
 [package]
 name = "orion_exp"
 # 独立发布所需：明确定义版本/edition/license 等字段，去除对 workspace 的继承
-version = "0.1.2"
+version = "0.2.0"
 edition = "2021"
 license = "MIT OR Apache-2.0"
 # 可选但推荐：在 crates.io 展示用的简介与 README
@@ -17,6 +17,8 @@ derive-getters = "0.5"
 wildmatch = "2.6"
 ipnet = "2.11"
 chrono = { version = "0.4" }
+arcstr = "1.2"
+smol_str = "0.3"
 
 
 [features]

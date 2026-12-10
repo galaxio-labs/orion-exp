@@ -288,6 +288,13 @@ mod tests {
     // 注意：此处不要为 LogicalExpress<u32, RustSymbol> 提供专门的 ConditionEvaluator 实现，
     // 否则会与上方的泛型实现冲突（E0119）。测试只需为 HashMap 提供 ValueGetter 即可，
     // 其余评估逻辑由通用实现覆盖。
+    /*
+    impl ConditionEvaluator<XMap<u32>> for LogicalExpress<u32, RustSymbol> {
+        fn evaluate(&self, data: &XMap<u32>) -> bool {
+            cmp_is_true(&self.op, self.left.as_ref(), &self.right, data)
+        }
+    }
+    */
 
     #[test]
     pub fn test_eq_u32() {
